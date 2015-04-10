@@ -58,4 +58,7 @@ El link de descarga es: http://sourceforge.net/projects/mlpy/files/
 Una vez instalados todos los requisitos se crea una carpeta en el directorio "C:/Wamp/www/" para que se guarden los archivos 
 que se van creando de php y funcionen con el servidor que viene en Wamp.
 Se inician los servidores de  Wamp y enseguida abrimos una pagina de su navegador ingresano la direccion 
-"localhost/nombre-de-carpeta" para acceder al index (muestra todos los archivos que se han guardado) y desde ahí se selecciona el archivo principal para empezar a probar el sistema creado
+"localhost/nombre-de-carpeta" para acceder al index (muestra todos los archivos que se han guardado) y desde ahí se selecciona el archivo principal para empezar a probar el sistema creado.
+
+Enseguida se encuentra el link de el proyecto realizado (El archivo principal es "estructura.html")
+https://www.dropbox.com/sh/6m9ohefhmzcwk4t/AACvqQcOcvHlmXfEPjIzVOdSa?dl=0
