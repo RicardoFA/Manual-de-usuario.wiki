@@ -46,7 +46,7 @@ El link de instalación es: http://scikit-learn.org/stable/install.html
 
 Libreria Mlpy
 Módulo de Python de machine learning que ofrece metodos de aprendizaje de problemas supervisados y no supervisados
-El link de instalacion es:  http://mlpy.sourceforge.net/docs/3.5/install.html
+El link de instalacion es:  http://mlpy.sourceforge.net/docs/3.5/install.html.
 El link de descarga es: http://sourceforge.net/projects/mlpy/files/
 
 Implementación
